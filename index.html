@@ -1,0 +1,194 @@
+<!Doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Temmy Yoga Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+     <a class="logo" href="#hero" aria-label="Temmy Yoga Store">
+  <img src="https://media.journoportfolio.com/users/427887/images/97be6e1c-a656-4b3e-9ef2-d7c97692beb7_max-600.jpg" alt="Temmy Yoga Store Logo" class="logo-image" />
+</a>
+
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small" aria-pressed="false">Dark</button>
+        <button id="cartBtn" class="btn small" aria-expanded="false">Cart (<span id="cart-count">0</span>)</button>
+        <button id="menuToggle" class="btn small mobile-only" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Breathe, Stretch, and Stay Hydrated </h1>
+          <p class="lead">Temmy Yoga Store is your space for everything yoga — from soft, breathable yoga wear to durable mats
+           that support every pose. Each product is carefully selected to help you move, stretch, and flow with confidence. Whether 
+           you’re just starting out or deep into your practice, you’ll find what you need to build a calm and consistent routine,
+           from yoga essentials and accessories to guided yoga videos made to inspire your journey.</p>
+
+          <div class="hero-cta">
+            <a href="#products" class="btn primary">Shop Products</a>
+          </div>
+
+        <div class="hero-media">
+  <img src="https://media.journoportfolio.com/users/427887/images/d8457a21-9e2f-43e9-8ea6-b33a205df853_max-600.jpeg" alt="Yoga Pose 1" class="hero-image">
+  <img src="https://media.journoportfolio.com/users/427887/images/04f10bf2-ebfd-46f4-a945-8c8c272fa8d5_max-600.jpeg" alt="Yoga Pose 2" class="hero-image">
+  <img src="https://media.journoportfolio.com/users/427887/images/97be6e1c-a656-4b3e-9ef2-d7c97692beb7_max-600.jpg" alt="Yoga Pose 3" class="hero-image">
+</div>
+
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Why choose Temmy Yoga Store?</h2>
+        <p class="section-sub">A small curated collection chosen for comfort, quality and flow.</p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon"></div>
+            <h3>Eco-friendly materials</h3>
+            <p>Products made from sustainable or recycled materials where possible.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon"></div>
+            <h3>Designed for practice</h3>
+            <p>Non-slip, breathable and durable — made to support your routine.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon"></div>
+            <h3>Curated by a yogi</h3>
+            <p>Items picked from real practice.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon"></div>
+            <h3>Support & videos</h3>
+            <p>Short tutorials and guidance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <p class="section-sub">Click Add to Cart to express interest. Checkout collects your contact so I can follow up.</p>
+
+        <div class="products-grid" id="products-list"></div>
+      </div>
+    </section>
+
+    <section id="seller" class="section light">
+      <div class="container">
+        <h2 class="section-title">Find more on my Selar store</h2>
+        <a class="btn primary" href="https://selar.com/m/mary-esso1" target="_blank" rel="noopener">Visit Selar Store</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-sub">Questions, requests, or custom orders — send a message.</p>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" id="name" name="name" required />
+            </label>
+
+            <label>
+              Email
+              <input type="email" id="email" name="email" required />
+            </label>
+
+            <label>
+              Message
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Message</button>
+              <div id="form-status" class="muted" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-aside">
+          <h3>Contact</h3>
+          <p class="muted">Mary Esso (Temmy)</p>
+          <p><strong>Email:</strong> <a href="mailto:essomary49@gmail.com">essomary49@gmail.com</a></p>
+          <div class="socials">
+            <a href="https://instagram.com/temmy.___" target="_blank" rel="noopener">Instagram</a> ·
+            <a href="https://tiktok.com/@temmy.___" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://youtube.com/@maryesso_" target="_blank" rel="noopener">Youtube</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Temmy Yoga Store</div>
+      <div class="footer-links">
+        <a href="https://selar.com/m/mary-esso1" target="_blank" rel="noopener">Shop</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="btn tiny">Close</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">₦0</strong></div>
+      <div>
+        <button id="checkoutBtn" class="btn primary">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="checkoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close" aria-label="Close">×</button>
+      <h3>Checkout (mock)</h3>
+      <p id="checkoutSummary" class="muted"></p>
+      <form id="checkoutForm" class="checkout-form" novalidate>
+        <label>
+          Full name
+          <input type="text" id="checkoutName" required />
+        </label>
+        <label>
+          Email
+          <input type="email" id="checkoutEmail" required />
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send Request</button>
+        </div>
+      </form>
+      <div id="checkoutResult" class="muted" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
